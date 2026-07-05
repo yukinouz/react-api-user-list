@@ -1,0 +1,32 @@
+.pagination {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.button {
+  padding: 8px 16px;
+  border: 1px solid var(--color-border-gray);
+  background-color: var(--color-base-white);
+
+  @media (any-hover: hover) {
+    &:hover {
+      background-color: var(--color-background-blue);
+      color: var(--color-base-white);
+      border-color: currentColor;
+    }
+  }
+
+  &.isDisabled {
+    background-color: var(--color-background-gray);
+    pointer-events: none;
+  }
+
+  &.isCurrent {
+    background-color: var(--color-background-blue);
+    color: var(--color-base-white);
+    pointer-events: none;
+    border-color: currentColor;
+  }
+}

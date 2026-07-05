@@ -1,0 +1,8 @@
+credentials/
+node_modules/
+.env*
+.next/
+dist/
+build/
+.npmrc
+*.lock
